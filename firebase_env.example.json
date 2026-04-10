@@ -1,0 +1,14 @@
+{
+  "useMockServices": false,
+  "firebaseApiKey": "your-api-key",
+  "firebaseAppId": "your-app-id",
+  "firebaseMessagingSenderId": "your-sender-id",
+  "firebaseProjectId": "your-project-id",
+  "firebaseAuthDomain": "your-project.firebaseapp.com",
+  "firebaseStorageBucket": "your-project.appspot.com",
+  "firebaseIosBundleId": "com.example.smartHealthAssistant",
+  "functionsRegion": "us-central1",
+  "openAIModel": "gpt-5-mini",
+  "openAIRealtimeModel": "gpt-realtime"
+}
+
